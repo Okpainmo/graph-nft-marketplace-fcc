@@ -28,7 +28,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # local env files
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -36,7 +35,6 @@ yarn-error.log*
 # vercel
 .vercel
 
-.env 
 artifacts
 cache 
 coverage.json 
@@ -78,7 +76,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # local env files
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -92,3 +89,8 @@ yarn-error.log*
 front-end-typescript/.next
 front-end-typescript/node_modules
 front-end-typescript/graph-nft-marketplace/node_modules
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
